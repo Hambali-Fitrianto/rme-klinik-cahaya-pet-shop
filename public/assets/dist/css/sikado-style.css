@@ -1,0 +1,82 @@
+/* .sikado-menu-theme{
+    background-color: #469B59 !important;
+    color: #fff !important;
+}
+
+.sikado-menu-text{
+    color: #fff !important;
+} */
+
+/* .sikado-sidebar{
+    color: red !important;
+} */
+/* .sikado-sidebar>.sikado-menu-item{
+    color: red !important;
+} */
+
+/* .sikado-menu-sub{
+    color: red !important;
+} */
+/* .sikado-menu-sub>.sikado-menu-item{
+    color: red !important;
+} */
+
+
+
+ /* // X-Small devices (portrait phones, less than 576px)
+// No media query for `xs` since this is the default in Bootstrap */
+
+/* // Small devices (landscape phones, 576px and up) */
+.il-login{
+    width: 150px;
+}
+@media (min-width: 576px) {
+    .pilih-kader{
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+    .il-login{
+        width: 150px;
+    }
+}
+
+/* // Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+    .pilih-kader{
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+    .il-login{
+        width: 200px;
+    }
+}
+
+/* // Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+    .pilih-kader{
+        padding-left: 200px;
+        padding-right: 200px;
+    }
+    .il-login{
+        width: 200px;
+    }
+}
+
+/* // X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+    .pilih-kader{
+        padding-left: 250px;
+        padding-right: 250px;
+    }
+    .il-login{
+        width: 300px;
+    }
+}
+
+/* // XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+    .pilih-kader{
+        padding-left: 250px;
+        padding-right: 250px;
+    }
+}
